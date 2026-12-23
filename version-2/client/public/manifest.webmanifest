@@ -1,0 +1,10 @@
+{
+  "name": "CareToken",
+  "short_name": "CareToken",
+  "description": "Book a doctor and follow the queue from your phone.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#dbe4ff",
+  "theme_color": "#2f449c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

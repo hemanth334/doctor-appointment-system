@@ -1,1 +1,8 @@
+# Downloaded libraries: "npm install" brings them back
+node_modules/
 
+# Private settings
+.env
+.env.*
+!.env.example
+.vercel/
