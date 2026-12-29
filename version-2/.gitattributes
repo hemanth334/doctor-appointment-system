@@ -1,0 +1,3 @@
+# Keep line endings exactly as saved: Windows needs CRLF in .bat files, Mac and Linux need LF in .sh files.
+*.bat -text
+*.sh -text

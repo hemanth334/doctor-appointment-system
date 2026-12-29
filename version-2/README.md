@@ -5,6 +5,19 @@ React, Express and PostgreSQL. Version 1 is kept unchanged in `../version-1`.
 
 ## Run it
 
+### The easy way
+
+| Laptop | Start this |
+|---|---|
+| Yours, already set up | Double-click `Run on My Laptop.bat` |
+| Any Windows laptop | Double-click `Run on Any Laptop.bat` |
+| Mac or Linux | `sh run-on-any-laptop.sh` |
+
+The "any laptop" files check for Node.js (and install it if they can), download the libraries, prepare the website, start it and open the browser. They need the internet the first time.
+They can also repair missing libraries, a busy port and damaged local data. Old data is set aside in `.data`, never deleted. Anything they can't repair is shown and saved in `start.log`.
+
+### By hand
+
 You need Node.js 22 or newer. There is no database to install.
 
 ```
